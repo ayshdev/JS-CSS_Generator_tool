@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS-Assignment 19</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <center>
+      <h1 class="text">JS-Assignment 19</h1>
+      <h2 class="text">CSS Generator tool</h2>
+    </center>
+
+    <div id="nav">
+      <a class="nav-links" href="index.html"><p>Home</p></a>
+      <a class="nav-links" href="box-shadow.html"><p>Box Shadow</p></a>
+      <a class="nav-links" href="text-shadow.html"><p>Text Shadow</p></a>
+      <a class="nav-links" href="gradient.html"><p>Gradient</p></a>
+      <a class="nav-links" href="css-cursor.html"><p>CSS Cursor</p></a>
+      <a class="nav-links" href="border.html"><p>Border</p></a>
+      <a class="nav-links" href="border-radius.html"><p>Border Radius</p></a>
+      <a class="nav-links" href="transform.html"><p>Transform</p></a>
+      <a class="nav-links" href="rgba-and-hex-color.html"
+        ><p>RGBA & Hex Color</p></a
+      >
+      <a class="nav-links" href="filter.html"><p>Filter</p></a>
+      <a class="nav-links" href="multiple-columns.html"
+        ><p>Multiple Columns</p></a
+      >
+    </div>
+
+    
+    <div id="boxes1">
+      <div id="box1">
+        <div class="box-header">
+          <p>Box Shadow Options</p>
+        </div>
+        <div id="controls1">
+          <div class="c1">
+            <div class="c1-a">
+              <p>Horizontal Shadow Length</p>
+              <input
+                type="range"
+                value="10"
+                id="range1"
+                class="ranges"
+                min="-100"
+                max="100"
+                onchange="change()"
+              />
+            </div>
+            <div class="c1-b">
+              <h6 id="hslval">10px</h6>
+            </div>
+          </div>
+
+          <div class="c1">
+            <div class="c1-a">
+              <p>Vertical Shadow Length</p>
+              <input
+                type="range"
+                value="10"
+                onchange="change()"
+                id="range2"
+                class="ranges"
+                min="-100"
+                max="100"
+              />
+            </div>
+            <div class="c1-b">
+              <h6 id="vslval">10px</h6>
+            </div>
+          </div>
+
+          <div class="c1">
+            <div class="c1-a">
+              <p>Blur Radius</p>
+              <input
+                type="range"
+                value="5"
+                onchange="change()"
+                id="range3"
+                class="ranges"
+                min="0"
+                max="100"
+                value="5"
+              />
+            </div>
+            <div class="c1-b">
+              <h6 id="brval">5px</h6>
+            </div>
+          </div>
+
+          <div class="c1">
+            <div class="c1-a">
+              <p>Spread Radius</p>
+              <input
+                type="range"
+                value="0"
+                onchange="change()"
+                id="range4"
+                class="ranges"
+                min="-100"
+                max="100"
+                value="0"
+              />
+            </div>
+            <div class="c1-b">
+              <h6 id="srval">0px</h6>
+            </div>
+          </div>
+
+          <div class="c2">
+            <div class="c2-a">
+              <p>Shadow Color</p>
+            </div>
+
+            <div class="c4-b">
+              <div class="c4-c">
+                <label for="sc-r">R:</label>
+                <input
+                  type="number"
+                  name="sc-r"
+                  id="sc-r"
+                  onchange="change()"
+                  class="rgb"
+                  value="118"
+                />
+              </div>
+              <div class="c4-c">
+                <label for="sc-g">G:</label>
+                <input
+                  type="number"
+                  name="sc-g"
+                  id="sc-g"
+                  onchange="change()"
+                  class="rgb"
+                  value="118"
+                />
+              </div>
+              <div class="c4-c">
+                <label for="sc-b">B:</label>
+                <input
+                  type="number"
+                  name="sc-b"
+                  id="sc-b"
+                  onchange="change()"
+                  class="rgb"
+                  value="118"
+                />
+              </div>
+
+              <!-- <p>rgb(118, 118, 118)</p> -->
+              <!-- <input type="color" onchange="change()" id="color1" class="colors" value="#767676">                    -->
+            </div>
+          </div>
+
+          <div class="c2">
+            <div class="c2-a">
+              <p>Box Color</p>
+            </div>
+            <div class="c2-b">
+              <p>rgb (255, 255, 255)</p>
+              <input
+                type="color"
+                onchange="change()"
+                id="color2"
+                class="colors"
+                value="#ffffff"
+              />
+            </div>
+          </div>
+
+          <div class="c3">
+            <div class="c3-a">
+              <p>Inset</p>
+            </div>
+            <div class="c3-b">
+              <p>OFF</p>
+              <label class="switch">
+                <input type="checkbox" onchange="change()" id="inset" />
+                <span class="slider"></span>
+              </label>
+              <p>ON</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="box2">
+        <div id="output1"></div>
+        <div id="result1">
+      <h5 id="result-1">box-shadow: 10px 10px 5px 0px rgb(222, 177, 233)</h5>
+    </div>
+      </div>
+    </div>
+
+
+    <script src="app.js"></script>
+  </body>
+</html>
